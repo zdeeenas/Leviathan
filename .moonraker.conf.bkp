@@ -75,7 +75,7 @@ managed_services = sonar
 system_dependencies = resources/system-dependencies.json
 
 [update_manager klipper]
-channel = stable
+channel = dev
 
 [update_manager katapult]
 type = git_repo
@@ -90,16 +90,6 @@ project_name = cartographer3d-plugin
 is_system_service = False
 managed_services = klipper
 info_tags = desc=Cartographer Plugin
-
-[update_manager Klippain-ShakeTune]
-type = git_repo
-origin = https://github.com/Frix-x/klippain-shaketune.git
-path = ~/klippain_shaketune
-virtualenv = /home/pi/klippy-env
-requirements = requirements.txt
-system_dependencies = system-dependencies.json
-primary_branch = main
-managed_services = klipper
 
 [update_manager KlipperScreen]
 type = git_repo
@@ -167,4 +157,21 @@ origin = https://github.com/FrankRamm/accel_homing.git
 primary_branch = main
 is_system_service = False
 managed_services = klipper
+
+[update_manager phase_correction]
+type = git_repo
+path = ~/klipper-phase-correction
+origin = https://github.com/tetsu97/klipper-phase-correction.git
+primary_branch = main
+channel = dev
+managed_services = klipper
+info_tags = 
+	desc=Phase correction (Klipper plugin)
+
+[update_manager wobblescope]
+type = executable
+channel = stable
+repo = mjonuschat/wobblescope
+path = ~/wobblescope
+managed_services = wobblescope
 

@@ -1,0 +1,27 @@
+diff --git a/extras/AFC_error.py b/extras/AFC_error.py
+index c740782..269ac73 100644
+--- a/extras/AFC_error.py
++++ b/extras/AFC_error.py
+@@ -147,7 +147,7 @@ class afcError:
+         """
+         self.set_error_state( True )
+         self.logger.info ('PAUSING')
+-        self.afc.gcode.run_script_from_command('PAUSE')
++        self.afc.gcode.run_script('PAUSE')
+         self.logger.debug("After User Pause")
+         self.afc.function.log_toolhead_pos()
+ 
+diff --git a/extras/AFC_stepper.py b/extras/AFC_stepper.py
+index 504aa4b..8bad1ce 100644
+--- a/extras/AFC_stepper.py
++++ b/extras/AFC_stepper.py
+@@ -750,7 +750,8 @@ class AFCExtruderStepper(AFCLane):
+                                         check_triggered=check_trigger)
+                 else:
+                     phoming.manual_home(toolhead=self, endstops=[endstop], pos=pos, speed=speed,
+-                                        triggered=triggered, check_triggered=check_trigger)
++                                        triggered=triggered, check_triggered=check_trigger,
++                                        gcmd=self.gcode.create_gcode_command("", "", {}))
+             end_ts = reactor.monotonic()
+             try:
+                 # Log distance at trigger using homing trigger positions

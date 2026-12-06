@@ -49,4 +49,10 @@ if [ -f "$config_folder/moonraker-sql.db" ]; then
   rm "$config_folder/moonraker-sql.db"
 fi
 
+# --- Push to Synology (background so BACKUP_CFG never times out) ---
+if [ -x /home/pi/backup_to_synology.sh ]; then
+  echo "Starting Synology backup in background..."
+  nice -n 19 ionice -c 3 /home/pi/backup_to_synology.sh >> /home/pi/printer_data/logs/synology_backup.log 2>&1 &
+fi
+
 echo "Backup finished."
