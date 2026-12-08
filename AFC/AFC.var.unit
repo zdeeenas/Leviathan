@@ -27,13 +27,13 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 154.60121992295876,
+            "weight": 74.17262602475185,
             "extruder_temp": 215,
             "bed_temp": 50,
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#00cc00",
-            "status": "Loaded",
+            "status": "None",
             "dist_hub": 138.81,
             "td1_data": {}
         },
@@ -64,7 +64,7 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 337.13047253862953,
+            "weight": 324.68743164195826,
             "extruder_temp": 240,
             "bed_temp": 105,
             "runout_lane": null,
@@ -86,7 +86,7 @@
             "current_map": "T2",
             "load": true,
             "prep": true,
-            "tool_loaded": true,
+            "tool_loaded": false,
             "loaded_to_hub": true,
             "material": "PLA",
             "density": 1.24,
@@ -105,9 +105,9 @@
             "extruder_temp": 215,
             "bed_temp": 50,
             "runout_lane": null,
-            "filament_status": "In Tool",
-            "filament_status_led": "#0000ff",
-            "status": "Tooled",
+            "filament_status": "Ready",
+            "filament_status_led": "#00cc00",
+            "status": "Loaded",
             "dist_hub": 75.62,
             "td1_data": {}
         },
@@ -150,13 +150,13 @@
         }
     },
     "system": {
-        "current_load": "lane3",
+        "current_load": null,
         "num_units": 1,
         "num_lanes": 4,
         "num_extruders": 1,
         "extruders": {
             "extruder": {
-                "lane_loaded": "lane3"
+                "lane_loaded": null
             }
         },
         "bypass": {
