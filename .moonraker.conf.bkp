@@ -91,6 +91,14 @@ is_system_service = False
 managed_services = klipper
 info_tags = desc=Cartographer Plugin
 
+[update_manager cartographer_firmware]
+type = git_repo
+primary_branch = main
+path = ~/cartographer_firmware
+origin = https://github.com/Cartographer3D/cartographer_firmware.git
+is_system_service = False
+info_tags = desc=Cartographer Firmware
+
 [update_manager KlipperScreen]
 type = git_repo
 path = ~/KlipperScreen
