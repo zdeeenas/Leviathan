@@ -183,3 +183,9 @@ repo = mjonuschat/wobblescope
 path = ~/wobblescope
 managed_services = wobblescope
 
+[analysis]
+platform = auto
+auto_dump_default_config = true
+enable_auto_analysis = true
+enable_estimator_updates = true
+
